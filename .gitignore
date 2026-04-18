@@ -1,0 +1,13 @@
+target/
+**/*.rs.bk
+*.pdb
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*.iml
+fixtures.jsonl
+fixtures.csv
+fixtures.parquet
+/tmp/

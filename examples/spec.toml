@@ -1,0 +1,46 @@
+# trade-fixture-generator sample spec
+# Generate 1M rows with: trade-fixtures generate --count 1000000 --spec examples/spec.toml --out out.jsonl --seed 42
+
+hs_chapters = ["84", "85", "61", "62", "72", "73", "87", "90"]
+origins = ["CN", "DE", "TR", "RU", "IR", "AE", "IT", "FR", "US", "JP"]
+importers = [
+    "Caspian Trade LLC",
+    "Baku Import Co",
+    "Globex Eurasia",
+    "Silk Road Logistics",
+    "Khazar Holdings",
+    "Absheron Shipping",
+]
+ports = ["Baku", "Alat", "Poti", "Batumi", "Aktau", "Bandar Abbas"]
+
+[[value_bands]]
+chapter_prefix = "84"
+low = 500.0
+high = 80000.0
+
+[[value_bands]]
+chapter_prefix = "85"
+low = 200.0
+high = 60000.0
+
+[[value_bands]]
+chapter_prefix = "*"
+low = 50.0
+high = 10000.0
+
+[date_range]
+start = "2024-01-01"
+end = "2024-12-31"
+
+[fraud]
+undervaluation_rate = 0.08
+misclassification_rate = 0.03
+sanctions_near_hit_rate = 0.01
+circular_trade_rate = 0.005
+sanctions_watchlist = [
+    "Rosneft",
+    "Gazprom",
+    "Huawei Tech",
+    "Sinopec",
+    "Bank Melli",
+]
