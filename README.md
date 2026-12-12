@@ -1,6 +1,6 @@
 # trade-fixture-generator
 
-A fast synthetic trade data generator for load-testing risk engines, fraud
+A synthetic trade data generator for load-testing risk engines, fraud
 detection models, and ETL pipelines. Emits millions of realistic customs
 declarations with tunable fraud injection knobs and reproducible seeds.
 
@@ -90,8 +90,14 @@ compute precision and recall without leakage.
 cargo bench
 ```
 
-Criterion measures per-row generation cost on single and multi-threaded
-pipelines.
+Criterion (`benches/generator_bench.rs`) measures `pipeline::generate` for
+1K, 10K and 100K rows. `generate` runs on rayon's default thread pool (all
+cores), so these are multi-threaded numbers; there is no single-threaded
+benchmark yet.
+
+Results not yet reproduced. Numbers will be published here once measured,
+together with the hardware (CPU model, cores), Rust version, build profile,
+input size and number of runs.
 
 ## Testing
 
