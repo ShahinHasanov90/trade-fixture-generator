@@ -1,12 +1,12 @@
 # trade-fixture-generator
 
 A fast synthetic trade data generator for load-testing risk engines, fraud
-detection models, and ETL pipelines. Emits millions of realistic customs
+detection models, and ETL pipelines. Emits millions of realistic import
 declarations with tunable fraud injection knobs and reproducible seeds.
 
 ## Why
 
-Real customs data is scarce, regulated, and rarely shareable. Teams building
+Real trade data is scarce, regulated, and rarely shareable. Teams building
 risk engines, anomaly scorers, and ETL pipelines need large volumes of data
 with known-bad examples planted at known rates. `trade-fixture-generator`
 produces declarations that look plausible at the field level and carry ground

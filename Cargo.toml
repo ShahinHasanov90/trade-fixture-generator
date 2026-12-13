@@ -2,7 +2,7 @@
 name = "trade-fixture-generator"
 version = "0.1.0"
 edition = "2021"
-description = "Synthetic customs declaration generator for load-testing risk engines"
+description = "Synthetic import declaration generator for load-testing risk engines"
 license = "MIT"
 readme = "README.md"
 

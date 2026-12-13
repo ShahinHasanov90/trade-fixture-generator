@@ -8,7 +8,7 @@ use trade_fixture_generator::spec::DeclarationSpec;
 use trade_fixture_generator::writer::write_to_path;
 
 #[derive(Parser, Debug)]
-#[command(name = "trade-fixtures", version, about = "Synthetic customs declaration generator")]
+#[command(name = "trade-fixtures", version, about = "Synthetic import declaration generator")]
 struct Cli {
     #[command(subcommand)]
     cmd: Cmd,
